@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Galeri Sekolah</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f9f9f9; }
+        .container { background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 8px #ddd; max-width: 900px; margin: auto; }
+        h1 { color: #2c3e50; text-align: center; }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .gallery-item {
+            width: 250px;
+            background: #f4f4f4;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 1px 4px #ccc;
+            text-align: center;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+        .caption {
+            padding: 10px;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Galeri Sekolah</h1>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="ulangthn.jpg" alt="Upacara">
+                <div class="caption">Kegiatan Upacara</div>
+            </div>
+            <div class="gallery-item">
+                <img src="sehat.png" alt="Olahraga bersama">
+                <div class="caption">Kegiatan Olahraga</div>
+            </div>
+            <div class="gallery-item">
+                <img src="guru.png" alt="workshop">
+                <div class="caption">workshop</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://source.unsplash.com/250x160/?school,event" alt="Acara Sekolah">
+                <div class="caption">Acara Sekolah</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://source.unsplash.com/250x160/?school,lab" alt="Laboratorium">
+                <div class="caption">Praktikum di Laboratorium</div>
+            </div>
+        </div>
